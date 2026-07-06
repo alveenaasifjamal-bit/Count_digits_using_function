@@ -9,7 +9,8 @@
     <script>
        
 
-        function countDigits(num){
+        function countDigits(){
+       let num = +prompt("enter a number and i will tell you it's length")
             let count = 0
             if(num === 0){
                 count++
@@ -20,7 +21,7 @@
             }
             return count
             }
-            let result = countDigits(0);
+            let result = countDigits();
             console.log(result)
             
 
